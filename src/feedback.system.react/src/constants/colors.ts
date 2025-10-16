@@ -1,0 +1,20 @@
+// GLOBAL DEFINITIONS OF COLOR
+export const COLOR = {
+    PRIMARY_MAIN: '#b7dc94',
+    PRIMARY_LIGHT: '#c7efa0',
+    PRIMARY_DARK: '#1d3c34',
+    SECONDARY_MAIN: '#F8F8F8',
+    SECONDARY_DARK: '#cfd2c5',
+    SECONDARY_DARKER: '#abafa3',
+    SECONDARY_LIGHT: '#f0f4e3',
+    TERTIARY_MAIN: "#428271",
+    TERTIARY_DARK: '#738f8a',
+    TERTIARY_LIGHT: '#88b7ac',
+    ERROR: '#a92f2f',
+    FUNCTIONALITY: '#55a992',
+    ISSUE: '#d73a3a',
+    GENERAL: '#bce893',
+    DELETE: '#7a3e3e'
+}
+
+// OLD PRIMARY LIGHT #428271

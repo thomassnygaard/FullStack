@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net7.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\FeedbackSystem.Modules.Rating.Core\FeedbackSystem.Modules.Rating.Core.csproj" />
+      <ProjectReference Include="..\FeedbackSystem.Shared.Abstractions\FeedbackSystem.Shared.Abstractions.csproj" />
+    </ItemGroup>
+
+</Project>

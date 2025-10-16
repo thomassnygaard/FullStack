@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net7.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\FeedbackSystem.Shared.Abstractions\FeedbackSystem.Shared.Abstractions.csproj" />
+      <ProjectReference Include="..\FeedbackSystem.Shared.Infrastructure\FeedbackSystem.Shared.Infrastructure.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Microsoft.TeamFoundationServer.Client" Version="19.219.0-preview" />
+    </ItemGroup>
+
+</Project>
